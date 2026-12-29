@@ -1,0 +1,21 @@
+[
+{"id":"citron1","who":"citron","say":"Si quelqu'un s'oppose à ce mariage, qu'il parle maintenant.","gap":0.5},
+{"id":"charlotte1","who":"charlotte","say":"Moi ! Je m'oppose !","gap":0.5},
+{"id":"clemence1","who":"clemence","say":"Charlotte ? Mais, tu es mon témoin !","gap":0.3},
+{"id":"charlotte2","who":"charlotte","say":"Justement. J'ai été témoin de tout.","gap":0.35},
+{"id":"bastien1","who":"bastien","say":"Charlotte, arrête ! Pas ici, s'il te plaît.","gap":0.35},
+{"id":"charlotte3","who":"charlotte","say":"Clémence, ton fiancé te ment depuis trois ans. Bastien n'est pas une banane.","gap":0.5},
+{"id":"clemence2","who":"clemence","say":"Pardon ?","gap":0.5},
+{"id":"charlotte4","who":"charlotte","say":"C'est une banane... Plantain !","gap":1.7},
+{"id":"bastien2","who":"bastien","say":"Je voulais te le dire, mon amour. Après la cuisson.","gap":0.5},
+{"id":"clemence3","who":"clemence","say":"Trois ans, Bastien ! Trois ans que tu me racontes des salades !","gap":0.35},
+{"id":"mamie1","who":"mamie","say":"Ça suffit !","gap":0.6},
+{"id":"mamie2","who":"mamie","say":"Laisse-le tranquille, Clémence. Toi non plus, tu n'es pas ce que tu crois.","gap":0.4},
+{"id":"clemence4","who":"clemence","say":"Mamie Reinette ? Qu'est-ce que tu racontes ?","gap":0.4},
+{"id":"mamie3","who":"mamie","say":"Une clémentine, ça n'a presque jamais de pépins. Et toi, ma chérie, tu en es pleine.","gap":0.7},
+{"id":"clemence5","who":"clemence","say":"Alors, je suis une mandarine ?","gap":0.9},
+{"id":"mamie4","who":"mamie","say":"Et ton vrai père est ici. Dans cette salle.","gap":3.4},
+{"id":"citron2","who":"citron","say":"Bon. Je crois que j'ai laissé quelque chose au four.","gap":0.5},
+{"id":"clemence6","who":"clemence","say":"Papa ?","gap":1.1},
+{"id":"fin","who":"narrateur","say":"Qui est le vrai père de Clémence ? Donne ta théorie en commentaire. La suite au prochain épisode !","gap":1.2}
+]
